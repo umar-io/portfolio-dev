@@ -24,21 +24,12 @@ export default function ContentLayout({
                 Hi, I'm Umar Irale
               </h2>
               <div className="flex items-center gap-4">
-                <a
-                  aria-label="View source code on GitHub"
-                  className="group flex h-9 w-9 cursor-pointer items-center justify-center rounded-md p-2 transition-all hover:bg-zinc-100 focus:outline-none focus:ring-2 focus:ring-zinc-400 focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-zinc-600 dark:focus:ring-offset-black dark:hover:bg-zinc-800"
-                  href="https://github.com/umar-io/portfolio-dev"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  <GitHubIcon className="h-5 w-5 text-zinc-600 transition-colors group-hover:text-zinc-900 dark:text-zinc-400 dark:group-hover:text-zinc-100" />
-                </a>
                 <ModeToggle />
               </div>
             </div>
             <p className="text-md">
               Software Engineer based in Lagos,{" "} with a passion for Design. Self proclaimed 10x
-              engineer currently working @dfold .
+              engineer Leading @salesjinja.
             </p>
             <div className="flex flex-row gap-4">
               <a
@@ -94,17 +85,6 @@ export default function ContentLayout({
               <span className="font-bold text-black/90 dark:text-zinc-100">
                 Umar Irale
               </span>
-            </p>
-            <p className="text-sm text-zinc-900 dark:text-muted-foreground">
-              Inspired by{" "}
-              <a
-                className="font-bold text-black/90 underline transition-opacity hover:opacity-75 dark:text-zinc-100"
-                href="https://ahmet.studio/"
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                Ahmet Kilinc
-              </a>
             </p>
           </div>
         </footer>
