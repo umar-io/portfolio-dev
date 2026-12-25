@@ -54,13 +54,13 @@ export const experiences: ExperienceItem[] = [
   {
     company: "Dfold",
     companyUrl: "",
-    location: "Lagos, NG",
+    location: "United Kingdom",
     currentPosition: {
       role: "PHP Developer",
       type: "Contract",
       startDate: new Date("2025-11-03"),
       endDate: new Date("2026-01-31"),
-      location: "Remote, NG",
+      location: "Remote, UK",
     },
     skills: [
       { name: "PHP" },
